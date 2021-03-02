@@ -80,10 +80,10 @@
 | updatedAt                       | dateTime             | not null             |
 
 ### Associations
-- `Orders` hasMany `Items` via `Order_Items`
+- `Orders` hasMany `Items` via `Order_Items` 
 
 
-##  `Order_Items`
+##  `Order_Items` (JOIN)
 | Column Name                     | Data Type            | Details              |
 | ------------------------------- | -------------------- | -------------------- |
 | **id**                          | **serial**           | **PK**, not null     |  
