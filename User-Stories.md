@@ -81,5 +81,5 @@ How can I purchase the items in my cart?
 ## As a logged in user, I want to be able to see my profile
 How can I see past orders that I have made? 
 > Users can click on "Past orders" in their user dropdown menu to see all order details from completed transactions. 
-> How can I see see what charity I have selected? 
+How can I see see what charity I have selected? 
 > Users will have their chosen charity listed on their user details in the profile dropdown menu.
