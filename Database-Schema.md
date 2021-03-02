@@ -22,6 +22,7 @@
 | description                     | string(2000)         | not null             |
 | img_url                         | string(255)          | not null             |
 | rating                          | float                | not null             |
+| type                            | string(20)           | not null             |
 | address                         | string(100)          | not null             |
 | city                            | string(50)           | not null             |
 | state                           | string(2)            | not null             |
