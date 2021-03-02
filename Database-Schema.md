@@ -1,4 +1,4 @@
-##  'Users'
+##  `Users`
 | Column Name                     | Data Type            | Details             |
 | ------------------------------- | -------------------- |-------------------- |
 | **id**                          | **serial**           | **PK**, not null    |
@@ -11,7 +11,7 @@
 | updatedAt                       | timestampz           | not null            |
 
 ###Associations
-- 'User' belongs to 'Charities' via 'charity_id'
+- `User` belongs to `Charities` via `charity_id`
 * User hasMany Reciepts via reciept_id
 
 | `Businesses`                    | Data Type            | Details              |
