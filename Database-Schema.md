@@ -11,8 +11,8 @@
 | updatedAt                       | dateTime           | not null            |
 
 ### Associations
-- `User` belongs to `Charities` via `charity_id`
-- `User` hasMany `Reciepts` via `reciept_id`
+- `Users` belongsTo `Charities` via `charity_id`
+- `Users` hasMany `Orders` via `user_id`
 
 ##  `Businesses`
 | Column Name                     | Data Type            | Details              |
@@ -32,6 +32,7 @@
 | updatedAt                       | dateTime             | not null             |
 
 ### Associations
+- `Businesses` hasMany `Items` via `business_id`
 
 ##  `Items`
 | Column Name                     | Data Type            | Details              |
@@ -44,6 +45,9 @@
 | img_url                         | string(255)          | not null             |
 | donation_percentage             | float                | not null             |
 
+
+### Associations
+- `Items` belongsTo `Businesses` via `business_id`
 
 ##  `Charities`
 | Column Name                     | Data Type            | Details              |
@@ -61,6 +65,9 @@
 | createdAt                       | dateTime             | not null             |
 | updatedAt                       | dateTime             | not null             |
 
+### Associations
+- `Charities` hasMany `Users` via `charity_id`
+
 ##  `Orders`
 | Column Name                     | Data Type            | Details              |
 | ------------------------------- | -------------------- | -------------------- |
@@ -71,6 +78,9 @@
 | donation_amount                 | float                | not null             |
 | createdAt                       | dateTime             | not null             |
 | updatedAt                       | dateTime             | not null             |
+
+### Associations
+- `Orders` hasMany `Items` via `Order_Items`
 
 
 ##  `Order_Items`
