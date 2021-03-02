@@ -5,6 +5,7 @@
 5. Map of businesses to choose from
 * Bonus: Menu or selection from businesses
 * Bonus: Reviews for businesses
+* Bonus: Business owners can edit business and items
 
 
 
