@@ -73,7 +73,6 @@
 | ------------------------------- | -------------------- | -------------------- |
 | **id**                          | **serial**           | **PK**, not null     |  
 | user_id                         | int                  | **FK**, not null     |
-| order_items_id                  | int                  | **FK**, not null     |
 | amount_paid                     | float                | not null             |
 | donation_amount                 | float                | not null             |
 | createdAt                       | dateTime             | not null             |
