@@ -37,7 +37,7 @@ How can I log in without creating an account?
 
 # Select A Charity
 ***
-## I want to be able to select a charity to benefit
+## As a loggin in user, I want to be able to select a charity to benefit
 
 How would I be able to find a charity to select?
 > Users can browse through a list of all of the charities that have signed up to use the platform on the 'Benefiting' page.
@@ -52,6 +52,7 @@ What can I do with the search results?
 
 # Explore businesses
 ***
-## I want to buy products or food from businesses online.
+## As a logged in user, I want to buy products or food from businesses online
 
-If 
+How would I find businesses that work with the platform? 
+> On the 'Explore' page of the app, users can browse shops and restaurants that are listed by category
