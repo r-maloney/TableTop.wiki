@@ -1,14 +1,13 @@
-1. Auth
-2. Select Charity (Charity Page)
-3. Display businesses (items to order)
-4. Shopping cart and checkout
-5. Map of businesses to choose from
+1. Registration / Login
+2. Display businesses (items to order)
+3. Shopping cart and checkout
+4. Map of businesses to choose from
+5. Select Charity (Charity Page)
 * Bonus: Menu or selection from businesses
 * Bonus: Reviews for businesses
 * Bonus: Business owners can edit business and items
 
 
 
-APIs and Packages: 
+APIs:
 - Mapbox GL
-- 
