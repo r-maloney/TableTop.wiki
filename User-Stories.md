@@ -1,5 +1,4 @@
 # User Auth
-***
 ## As a user without an account, I want to sign up for an account via a form so that I can log in.
 What information do I need to sign up?
 > Users will need to provide their first and last name, email address, and a password to register.
@@ -34,9 +33,9 @@ How can I log in without creating an account?
 
 
 ***
+***
 
 # Select A Charity
-***
 ## As a loggin in user, I want to be able to select a charity to benefit
 
 How would I be able to find a charity to select?
@@ -46,11 +45,9 @@ What can I do with the search results?
 > Users can read through descriptions about the work of each charity and select one charity of their choice to benefit.
 
 
-
-
+***
 ***
 # Explore businesses
-***
 ## As a logged in user, I want to search through businesses that will benefit charity
 
 How would I find businesses that work with the platform? 
@@ -69,8 +66,8 @@ How do I purchase an item from a business?
 
 
 ***
-# Shopping Cart
 ***
+# Shopping Cart
 ## As a logged in user, I want to purchase from the online store
 How do I view my shopping cart? 
 > A user can click on the shopping cart icon on the menu bar to see an updated list of items in their shopping cart
@@ -85,6 +82,6 @@ How can I update the items in my shopping cart?
 
 
 ***
-# User Profile
 ***
+# User Profile
 ## Receipts
