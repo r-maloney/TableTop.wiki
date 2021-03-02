@@ -49,10 +49,42 @@ What can I do with the search results?
 
 
 ***
-
 # Explore businesses
 ***
-## As a logged in user, I want to buy products or food from businesses online
+## As a logged in user, I want to search through businesses that will benefit charity
 
 How would I find businesses that work with the platform? 
-> On the 'Explore' page of the app, users can browse shops and restaurants that are listed by category
+> On the 'Explore' page of the app, users can browse shops and restaurants that are listed by category (restaurants, retail, services, etc). Users can also use the map on the explore page to look for businesses near them. 
+
+How do I know how much is going to benefit the charity? 
+> Each item a business is selling will list the benefit amount relative to the price of the item.
+
+
+## As a logged in user, I want to buy from businesses on the platform
+Once I find a business that I want to buy from, how can I find what they are selling? 
+> By clicking on a business, a user can find out more information about the business including a menu of their products.
+
+How do I purchase an item from a business? 
+> A user can add an item to their shopping cart by clicking 'add to cart' next to the item on a business's' profile. See "Shopping cart" for how to checkout. 
+
+
+***
+# Shopping Cart
+***
+## As a logged in user, I want to purchase from the online store
+How do I view my shopping cart? 
+> A user can click on the shopping cart icon on the menu bar to see an updated list of items in their shopping cart
+
+How do I know how much I am buying? 
+> A total amount due will be displayed in the shopping cart along with a "benefit" amount that will go to the charity of the users choice. 
+
+How can I update the items in my shopping cart? 
+> Users can updated the quantity of an item in their cart by clicking the "+" or "-" buttons next to the item quantity. Users can also remove the item from their cart by clicking the "remove" button. 
+
+
+
+
+***
+# User Profile
+***
+## Receipts
