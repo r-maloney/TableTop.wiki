@@ -32,8 +32,6 @@ How can I log in without creating an account?
 
 
 
-***
-***
 
 # Select A Charity
 ## As a loggin in user, I want to be able to select a charity to benefit
@@ -45,8 +43,6 @@ What can I do with the search results?
 > Users can read through descriptions about the work of each charity and select one charity of their choice to benefit.
 
 
-***
-***
 # Explore businesses
 ## As a logged in user, I want to search through businesses that will benefit charity
 
@@ -65,8 +61,6 @@ How do I purchase an item from a business?
 > A user can add an item to their shopping cart by clicking 'add to cart' next to the item on a business's' profile. See "Shopping cart" for how to checkout. 
 
 
-***
-***
 # Shopping Cart
 ## As a logged in user, I want to purchase from the online store
 How do I view my shopping cart? 
@@ -78,10 +72,14 @@ How do I know how much I am buying?
 How can I update the items in my shopping cart? 
 > Users can updated the quantity of an item in their cart by clicking the "+" or "-" buttons next to the item quantity. Users can also remove the item from their cart by clicking the "remove" button. 
 
+How can I purchase the items in my cart? 
+> This is a demo application so no actual purchases can be made, but by clicking "Order Now", a user can finalizing their order and will receive an order form as a receipt. 
 
 
 
-***
-***
 # User Profile
-## Receipts
+## As a logged in user, I want to be able to see my profile
+How can I see past orders that I have made? 
+> Users can click on "Past orders" in their user dropdown menu to see all order details from completed transactions. 
+> How can I see see what charity I have selected? 
+> Users will have their chosen charity listed on their user details in the profile dropdown menu.
