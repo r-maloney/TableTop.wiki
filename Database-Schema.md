@@ -6,7 +6,7 @@
 | last_name                       | string(50)           | not null            |
 | email                           | string(255)          | unique, not null    |                       
 | hashed_password                 | string(255)          | not null            |
-| charity_id                      | integer              |                     |
+| charity_id                      | integer              | **FK**, not null    |
 | createdAt                       | dateTime             | not null            |
 | updatedAt                       | dateTime             | not null            |
 
