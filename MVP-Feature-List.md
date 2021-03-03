@@ -10,7 +10,7 @@
 # Map of businesses to choose from
 > Map of local business to explore
 # Select Charity (Charity Page)
-> Charities listed with option to select one to benefit. 
+> Charities listed with option to select one to benefit
 # Bonus: 
 * Menu or selection from businesses
 * Reviews for businesses
