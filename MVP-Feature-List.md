@@ -6,8 +6,7 @@
 # Display businesses 
 > Business listed by category: restaurant/ bar, retail, services, local, featured/ specials etc.
 # Shopping cart and checkout
-> Users can add/update/delete items in a cart and complete transaction. 
-> Completed transaction will create an order form.
+> Users can add/update/delete items in a cart and complete transaction which will create an order form
 # Map of businesses to choose from
 > Map of local business to explore
 # Select Charity (Charity Page)
