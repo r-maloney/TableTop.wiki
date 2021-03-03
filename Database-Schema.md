@@ -45,7 +45,8 @@
 | business_id                     | int                  | **FK**, not null     |
 | img_url                         | string(255)          | not null             |
 | donation_percentage             | float                | not null             |
-
+| createdAt                       | dateTime             | not null             |
+| updatedAt                       | dateTime             | not null             |
 
 ### Associations
 - `Items` belongsTo `Businesses` via `business_id`
