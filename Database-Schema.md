@@ -2,13 +2,13 @@
 | Column Name                     | Data Type            | Details             |
 | ------------------------------- | -------------------- |-------------------- |
 | **id**                          | **serial**           | **PK**, not null    |
-| first_name                      | string(50)          | not null            |
-| last_name                       | string(50)          | not null            |
-| email                           | string(255)         | unique, not null    |                       
-| hashed_password                 | string(255)         | not null            |
-| charity_id                      | integer                  |                     |
-| createdAt                       | dateTime           | not null            |
-| updatedAt                       | dateTime           | not null            |
+| first_name                      | string(50)           | not null            |
+| last_name                       | string(50)           | not null            |
+| email                           | string(255)          | unique, not null    |                       
+| hashed_password                 | string(255)          | not null            |
+| charity_id                      | integer              |                     |
+| createdAt                       | dateTime             | not null            |
+| updatedAt                       | dateTime             | not null            |
 
 ### Associations
 - `Users` belongsTo `Charities` via `charity_id`
@@ -21,8 +21,8 @@
 | name                            | string(100)          | not null             | 
 | description                     | string(2000)         | not null             |
 | img_url                         | string(255)          | not null             |
-| rating                          | float                | not null             |
-| type                            | string(20)           | not null             |
+| rating                          | float                |                      |
+| type                            | string(20)           |                      |
 | address                         | string(100)          | not null             |
 | city                            | string(50)           | not null             |
 | state                           | string(2)            | not null             |
